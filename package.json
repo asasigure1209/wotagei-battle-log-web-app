@@ -35,7 +35,7 @@
     "@cloudflare/workers-types": "^5.20261127.1",
     "@nuxt/test-utils": "^4.4.0",
     "@storybook/addon-docs": "^10.6.9",
-    "@storybook/addon-vitest": "^10.6.9",
+    "@storybook/addon-vitest": "^11.0.2",
     "@storybook/vue3-vite": "^10.6.9",
     "@typescript/native": "npm:typescript@^7.0.2",
     "@vitejs/plugin-vue": "^6.0.11",
